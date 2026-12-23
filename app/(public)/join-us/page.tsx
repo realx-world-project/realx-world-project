@@ -60,7 +60,7 @@ export default function JoinUsPage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-black to-gray-900 py-16 sm:py-24">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="mb-4 text-3xl font-bold text-[#D4AF37] sm:text-5xl">
+          <h1 className="mb-4 font-display text-3xl font-bold text-[#D4AF37] sm:text-5xl">
             Join the RealX World Team
           </h1>
           <p className="mx-auto max-w-2xl text-base text-gray-300 sm:text-lg">

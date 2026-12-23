@@ -15,12 +15,13 @@ export function AuthCard({ title, subtitle, children }: AuthCardProps) {
           <CardContent className="pt-8 pb-6 px-8">
             <div className="flex justify-center mb-4">
               <Image
-                src="/logo.jpeg"
+                src="/brand/realx-compact-light.svg"
                 alt="RealX World"
-                width={100}
-                height={34}
+                width={120}
+                height={100}
                 className="object-contain"
                 priority
+                unoptimized
               />
             </div>
             <div className="text-center mb-6">

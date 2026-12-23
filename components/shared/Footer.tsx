@@ -8,15 +8,14 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {/* About */}
           <div>
-            <div className="bg-black rounded-lg p-2 inline-block">
-              <Image
-                src="/logo.jpeg"
-                alt="RealX World"
-                width={100}
-                height={33}
-                className="object-contain"
-              />
-            </div>
+            <Image
+              src="/brand/realx-wordmark-dark.svg"
+              alt="RealX World"
+              width={190}
+              height={29}
+              className="h-auto"
+              unoptimized
+            />
             <p className="mt-4 text-sm text-gray-400">
               A world of Varied Real Estate Transactions and Exchange.
             </p>
