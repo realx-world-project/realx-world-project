@@ -143,7 +143,7 @@ export default async function HomePage() {
                 "@id": "https://www.realxworld.net/#organization",
                 name: "RealX World",
                 url: "https://www.realxworld.net",
-                logo: "https://www.realxworld.net/logo.png",
+                logo: "https://www.realxworld.net/brand/realx-logo-512.png",
                 contactPoint: {
                   "@type": "ContactPoint",
                   contactType: "customer service",
@@ -163,7 +163,7 @@ export default async function HomePage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-black to-gray-900 py-16 sm:py-24">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="mb-4 text-3xl font-bold text-[#D4AF37] sm:text-5xl">
+          <h1 className="mb-4 font-display text-3xl font-bold text-[#D4AF37] sm:text-5xl">
             Welcome to RealX World
           </h1>
           <p className="mx-auto mb-4 max-w-2xl text-lg font-medium text-white sm:text-xl">

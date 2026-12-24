@@ -61,16 +61,15 @@ export function Navbar() {
 
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <div className="bg-white rounded p-1">
-              <Image
-                src="/logo.jpeg"
-                alt="RealX World"
-                width={100}
-                height={33}
-                className="object-contain"
-                priority
-              />
-            </div>
+            <Image
+              src="/brand/realx-wordmark-light.svg"
+              alt="RealX World"
+              width={170}
+              height={26}
+              className="h-auto w-[130px] sm:w-[170px]"
+              priority
+              unoptimized
+            />
           </Link>
 
           {/* Desktop Nav Links */}

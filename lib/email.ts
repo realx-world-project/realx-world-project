@@ -34,8 +34,8 @@ export async function sendEmail({
 export function verificationEmail(verifyUrl: string): string {
   return `
     <div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;background:#F9F8F4;padding:40px 24px;">
-      <div style="background:#0A0A0A;padding:24px;text-align:center;border-radius:8px 8px 0 0;">
-        <h1 style="color:#D4AF37;margin:0;font-size:24px;">RealX World</h1>
+      <div style="background:#0B0B0D;padding:24px;text-align:center;border-radius:8px 8px 0 0;">
+        <img src="https://www.realxworld.net/brand/realx-wordmark-dark.png" alt="RealX World" width="220" style="display:inline-block;height:auto;border:0;" />
       </div>
       <div style="background:#ffffff;padding:32px 24px;border-radius:0 0 8px 8px;border:1px solid #e5e7eb;">
         <h2 style="color:#0A0A0A;margin-bottom:16px;">Verify Your Email Address</h2>
@@ -95,11 +95,8 @@ export function welcomeEmail(name: string, role: string): string {
 
           <!-- Header -->
           <tr>
-            <td style="background-color:#0A0A0A;padding:32px 40px;text-align:center;border-radius:12px 12px 0 0;">
-              <h1 style="margin:0;font-size:28px;font-weight:900;letter-spacing:2px;">
-                <span style="color:#D4AF37;">REAL</span><span style="color:#ffffff;">X</span>
-                <span style="color:#D4AF37;font-size:16px;font-weight:400;letter-spacing:1px;display:block;margin-top:4px;">...LIMITLESS REAL ESTATE EXCHANGE.</span>
-              </h1>
+            <td style="background-color:#0B0B0D;padding:32px 40px;text-align:center;border-radius:12px 12px 0 0;">
+              <img src="https://www.realxworld.net/brand/realx-wordmark-dark.png" alt="RealX World" width="220" style="display:inline-block;height:auto;border:0;" />
             </td>
           </tr>
 
@@ -250,11 +247,8 @@ function notificationEmail({
 
           <!-- Header -->
           <tr>
-            <td style="background-color:#0A0A0A;padding:32px 40px;text-align:center;border-radius:12px 12px 0 0;">
-              <h1 style="margin:0;font-size:28px;font-weight:900;letter-spacing:2px;">
-                <span style="color:#D4AF37;">REAL</span><span style="color:#ffffff;">X</span>
-                <span style="color:#D4AF37;font-size:16px;font-weight:400;letter-spacing:1px;display:block;margin-top:4px;">...LIMITLESS REAL ESTATE EXCHANGE.</span>
-              </h1>
+            <td style="background-color:#0B0B0D;padding:32px 40px;text-align:center;border-radius:12px 12px 0 0;">
+              <img src="https://www.realxworld.net/brand/realx-wordmark-dark.png" alt="RealX World" width="220" style="display:inline-block;height:auto;border:0;" />
             </td>
           </tr>
 
